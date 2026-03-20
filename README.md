@@ -4,7 +4,7 @@ Welcome to **TaskFlow**! This is a simple, no-nonsense full-stack application de
 
 Whether you need to remember to buy groceries or track a larger project, TaskFlow has your back. We specifically kept the design incredibly clean—relying on standard, highly-readable HTML and basic layout rules—so that you can focus purely on your tasks.
 
-## 🛠️ What’s Under the Hood?
+##  What’s Under the Hood?
 
 This project is split into two halves that talk to each other seamlessly:
 
@@ -20,7 +20,7 @@ This project is split into two halves that talk to each other seamlessly:
 
 ---
 
-## 🚀 How to Run It Locally
+##  How to Run It Locally
 
 Getting the app running on your machine is super easy. You'll just need two terminal windows.
 
